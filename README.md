@@ -4,6 +4,14 @@ Open-source marketing skills for Codex and Claude Code: SEO, growth strategy, go
 
 This is a public, single-catalogue collection for marketers who want an agent to produce usable work: strategy, research, SEO, content, social, lifecycle campaigns, creative briefs, reporting, and client communication. Each workflow has a defined output and a quality check.
 
+## Publishing approved social content
+
+Keep publishing behind the existing human-approval gate, then use
+[BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) to adapt,
+schedule, and publish the approved content. The [BulkPublish social media
+content skills](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills)
+and [API docs](https://app.bulkpublish.com/docs) describe the handoff.
+
 Every workflow specifies the decision it supports, the inputs it needs, the deliverable it must return, and the checks that make the answer safe to use.
 
 ## Start here
